@@ -1,0 +1,15 @@
+[project]
+name = "patientmatch"
+version = "0.3.0"
+description = "Privacy-preserving patient identity resolution: Bloom-filter encoding, MinHash-LSH blocking, Fellegi-Sunter EM, guarded clustering, feature-flagged service."
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "matplotlib>=3.7"]
+
+[project.scripts]
+patientmatch = "patientmatch.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
